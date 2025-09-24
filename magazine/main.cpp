@@ -1,6 +1,7 @@
 #include <iostream>
-
+#include "magazine.h"
 int main()
 {
-    std::cout << "Hello World!\n";
+	magazine obj1("Natalya", 2007, "avavavavava", "+38097111111", "vanya@gmail.com");
+	obj1.printMagazine();
 }

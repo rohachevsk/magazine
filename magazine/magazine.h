@@ -13,7 +13,7 @@ public:
 	magazine(magazine&& obj);
 	magazine(const magazine& obj);
 	~magazine();
-	void addNewMagazine();
+	//void addNewMagazine();
 	void printMagazine();
 	const char* getName();
 	void setName(const char *n);

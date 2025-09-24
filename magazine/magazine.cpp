@@ -36,6 +36,7 @@ magazine::magazine(const magazine& obj)
 	description = obj.description;
 	phone = obj.phone;
 	email = obj.email;
+	count++;
 }
 int magazine::count = 0;
 magazine::~magazine()
@@ -46,35 +47,41 @@ magazine::~magazine()
 	delete[] email;
 }
 
-void magazine::addNewMagazine()
-{
-	char name[50];
-	int year;
-	char description[500];
-	char phone[10];
-	char email[30];
-	cout << "Enter the name of magazine" << endl;
-	cin.getline(name, 50);
-	cout << "Enter year of foundation" << endl;
-	cin >> year;
-	if (year > 2025 && year < 1900)
-	{
-		cout << "Wrong year;" << endl;
-	}
-	cout << "Enter description: " << endl;
-	cin.getline(description, 500);
-	cin.ignore();
-	cout << "Enter phone: " << endl;
-	cin.getline(phone, 10);
-	cout << "Enter email: " << endl;
-	cin.getline(email, 10);
-	magazine m = magazine(name, year, description, phone, email);
-
-}
+//void magazine::addNewMagazine()
+//{
+//	char name[50];
+//	int year;
+//	char description[500];
+//	char phone[10];
+//	char email[30];
+//	cout << "Enter the name of magazine" << endl;
+//	cin.getline(name, 50);
+//	cout << "Enter year of foundation" << endl;
+//	cin >> year;
+//	if (year > 2025 && year < 1900)
+//	{
+//		cout << "Wrong year;" << endl;
+//	}
+//	cout << "Enter description: " << endl;
+//	cin.getline(description, 500);
+//	cin.ignore();
+//	cout << "Enter phone: " << endl;
+//	cin.getline(phone, 10);
+//	cout << "Enter email: " << endl;
+//	cin.getline(email, 10);
+//	magazine m = magazine(name, year, description, phone, email);
+//
+//}
+static int count = 0;
 
 void magazine::printMagazine()
 {
-
+	cout << "Magazine " << count  << endl;
+	cout << "Name: " << name << endl;
+	cout << "Year of foundation: " << year << endl;
+	cout << "Description: " << description << endl;
+	cout << "Phone: " << phone << endl;
+	cout << "Email: " << email << endl;
 }
 
 const char* magazine::getName()
